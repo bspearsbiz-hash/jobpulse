@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="origin">
+<script>if (window.top !== window.self) { window.top.location.replace(window.location.href); }</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Sales Role | Job Pulse</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://joinjobpulse.com/role.html">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{
+  /* Layout: a presentation you share on a call. Brand bar + tab rail, one big view at a time. #coach is the presenter's remote. Job Pulse brand: night navy and the green pulse, one theme by choice. */
+  --bg:#070a12; --card:#101627; --card2:#141c31; --field:#0b1020; --line:#1e2a46; --line2:#2c3c66;
+  --text:#f2f5fb; --muted:#8c98b8; --pulse:#22e58a; --dark:#04120a; --warn:#ffb547;
+  --font:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--bg) radial-gradient(1300px 620px at 50% -10%,#122042 0%,var(--bg) 58%) no-repeat;color:var(--text);line-height:1.5;-webkit-font-smoothing:antialiased;min-height:100%}
+[hidden]{display:none!important}
+.wrap{max-width:1120px;margin:0 auto;padding-left:20px;padding-right:20px}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--pulse);outline-offset:3px}
+h1,h2,h3{text-wrap:balance;line-height:1.1;letter-spacing:-.02em}
+h1{font-size:clamp(2.3rem,5.4vw,4rem);font-weight:800}
+h1 em,h2 em{font-style:normal;color:var(--pulse)}
+h2{font-size:clamp(1.5rem,2.6vw,2rem);font-weight:800}
+h3{font-size:1.2rem;font-weight:800}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--pulse);background:rgba(34,229,138,.08);border:1px solid rgba(34,229,138,.25);padding:6px 13px;border-radius:999px}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--pulse)}
+.lede{font-size:clamp(1.1rem,1.9vw,1.4rem);color:var(--muted);max-width:60ch}
+.lede strong{color:var(--text)}
+.fine{font-size:.92rem;color:var(--muted);max-width:70ch}
+
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem}
+.brand i{width:36px;height:36px;border-radius:10px;background:linear-gradient(160deg,#121a30,#0b1020);border:1px solid var(--line);display:grid;place-items:center}
+.brand svg{width:23px;height:23px}
+.brand span{color:var(--pulse)}
+.brand small{font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-left:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line2);background:var(--card);padding:9px 14px;border-radius:12px;font-weight:700;font-size:.9rem;cursor:pointer;text-decoration:none}
+.btn:hover{border-color:var(--pulse)}
+.btn.go{background:var(--pulse);border-color:var(--pulse);color:var(--dark)}
+.btn:disabled{opacity:.45;cursor:default}
+nav.tabs{position:sticky;top:0;z-index:5;background:rgba(7,10,18,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.tabs .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.tab{padding:13px 15px;text-decoration:none;color:var(--muted);font-weight:700;font-size:.98rem;border-bottom:2px solid transparent;white-space:nowrap}
+.tab[aria-current="page"]{color:var(--text);border-bottom-color:var(--pulse)}
+body.is-coach nav.tabs,body.is-coach #fsBtn{display:none}
+
+main{padding-top:36px;padding-bottom:56px}
+section[data-view]{display:none;gap:28px}
+section[data-view].on{display:grid}
+.hero{display:grid;gap:18px;justify-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;display:grid;gap:16px}
+.spot{box-shadow:0 0 0 2px var(--pulse),0 0 0 9px rgba(34,229,138,.14);border-radius:20px;transition:box-shadow .3s}
+.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.stat b{display:block;font-size:clamp(1.6rem,3vw,2.3rem);font-weight:800;letter-spacing:-.02em;color:var(--pulse);line-height:1.05}
+.stat span{display:block;color:var(--muted);font-size:.98rem;margin-top:6px}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--card2);border:1px solid var(--line);border-radius:18px;padding:20px;display:grid;gap:10px;align-content:start}
+.card p,.panel p{color:var(--muted);font-size:1.05rem}
+.card p strong,.panel p strong{color:var(--text)}
+.tag{font-size:.74rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--pulse)}
+ul.ticks{list-style:none;display:grid;gap:10px;font-size:1.08rem}
+ul.ticks li{position:relative;padding-left:36px}
+ul.ticks li::before{content:"\2713";position:absolute;left:0;top:2px;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--pulse);color:var(--dark);font-size:.8rem;font-weight:800}
+ul.ticks.no li::before{content:"\2715";background:rgba(255,181,71,.16);color:var(--warn)}
+.tablewrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:1.1rem;font-variant-numeric:tabular-nums}
+th{text-align:left;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:10px 14px;border-bottom:1px solid var(--line)}
+td{padding:16px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:800}
+td.big{font-weight:800;color:var(--pulse);white-space:nowrap}
+.calc{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:22px;align-items:center}
+.sliders{display:grid;gap:16px}
+.slider{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center}
+.slider label{font-weight:700}
+.slider output{font-weight:800;font-variant-numeric:tabular-nums;font-size:1.2rem;min-width:2ch;text-align:right}
+.slider input{grid-column:1/-1;width:100%;accent-color:var(--pulse)}
+.total{background:var(--field);border:1px solid var(--line2);border-radius:18px;padding:22px;text-align:center}
+.total b{display:block;font-size:clamp(2.4rem,5vw,3.6rem);font-weight:800;color:var(--pulse);letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1}
+.total span{color:var(--muted);display:block;margin-top:8px}
+.phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:ph}
+.steps{display:grid;gap:10px;counter-reset:st}
+.step{display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start;background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.step::before{counter-increment:st;content:counter(st);display:grid;place-items:center;width:36px;height:36px;border-radius:11px;font-weight:800;background:rgba(34,229,138,.12);color:var(--pulse);border:1px solid rgba(34,229,138,.25)}
+.step.done::before{content:"\2713";background:var(--pulse);color:var(--dark)}
+.step b{display:block;font-size:1.1rem}
+.step p{color:var(--muted)}
+details.q{background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:0 18px}
+details.q summary{cursor:pointer;font-weight:800;font-size:1.12rem;padding:16px 0;list-style-position:outside}
+details.q p{color:var(--muted);font-size:1.05rem;padding:0 0 16px;max-width:70ch}
+.faq{display:grid;gap:10px}
+footer.foot{padding:0 0 40px;color:var(--muted);font-size:.8rem}
+footer.foot a{color:var(--muted)}
+body.is-coach footer.foot{display:none}
+:root:fullscreen footer.foot{display:none}
+
+/* coach: the presenter's remote, built for a phone */
+.coach{max-width:560px;margin:0 auto;display:grid;gap:14px}
+.pill{display:inline-flex;align-items:center;gap:7px;font-size:.8rem;font-weight:800;padding:5px 11px;border-radius:999px;background:var(--card2);color:var(--muted);border:1px solid var(--line)}
+.pill i{width:8px;height:8px;border-radius:50%;background:currentColor}
+.pill.on{color:var(--pulse);border-color:rgba(34,229,138,.4)}
+.pill.off{color:var(--warn);border-color:rgba(255,181,71,.4)}
+.c-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.c-count{font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.c-prog{height:6px;background:var(--card2);border-radius:3px;overflow:hidden}
+.c-prog div{height:100%;background:var(--pulse);border-radius:3px;width:0}
+.c-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;display:grid;gap:16px}
+.c-card h2{font-size:1.45rem}
+.c-lab{font-size:.72rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+.c-do{font-size:1rem}
+.c-say{white-space:pre-wrap;font-size:1.2rem;line-height:1.5;background:var(--field);border:1px solid var(--line);border-left:3px solid var(--pulse);border-radius:12px;padding:14px 16px}
+.c-tip{font-size:.95rem;color:#f3d9a6;background:rgba(255,181,71,.07);border:1px solid rgba(255,181,71,.3);border-radius:12px;padding:10px 12px}
+.c-nav{display:grid;grid-template-columns:1fr 2fr;gap:10px;position:sticky;bottom:10px}
+.c-nav .btn{padding:16px;font-size:1.1rem;border-radius:16px}
+.c-list{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 16px}
+.c-list summary{cursor:pointer;font-weight:700;padding:14px 0}
+.c-list ol{list-style:none;display:grid;gap:2px;padding-bottom:12px}
+.c-list button{width:100%;text-align:left;background:none;border:0;padding:8px 10px;border-radius:9px;cursor:pointer;color:var(--muted);font-size:.95rem}
+.c-list button[aria-current="step"]{background:var(--card2);color:var(--text);font-weight:700}
+
+@media (max-width:900px){
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cols,.cols3,.phases,.calc{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.spot{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><i><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M8 34h12l5-14 8 28 7-20 4 6h12" stroke="#22e58a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Job&nbsp;<span>Pulse</span><small id="brandSub">Sales team</small></div>
+    <button class="btn" id="fsBtn" type="button">Full screen</button>
+  </div>
+</header>
+<nav class="tabs" aria-label="Sections">
+  <div class="wrap">
+    <a class="tab" href="#role">The role</a>
+    <a class="tab" href="#sell">What you sell</a>
+    <a class="tab" href="#pay">How you get paid</a>
+    <a class="tab" href="#path">Your path</a>
+    <a class="tab" href="#start">How to start</a>
+    <a class="tab" href="#faq">Questions</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<section data-view="role">
+  <div class="hero" id="role-hero">
+    <span class="eyebrow"><i></i>Commission only &middot; 100% remote</span>
+    <h1>Get paid to put <em>people to work.</em></h1>
+    <p class="lede">You bring in customers for <strong>Job Pulse</strong> and <strong>Packed House</strong>. You earn a cut of every sale. You choose your hours.</p>
+  </div>
+  <div class="stats" id="role-stats">
+    <div class="stat"><b>$0</b><span>to join. No fees, ever.</span></div>
+    <div class="stat"><b>100%</b><span>remote. Work from your phone.</span></div>
+    <div class="stat"><b>Yours</b><span>hours. No set schedule.</span></div>
+    <div class="stat"><b data-pay="payday">Friday</b><span>is payout day, every week.</span></div>
+    <div class="stat"><b>2</b><span>things you can sell.</span></div>
+  </div>
+  <div class="cols" id="role-fit">
+    <div class="panel"><h3>This is for you if</h3>
+      <ul class="ticks"><li>You know people who are job hunting or stuck in a job they hate.</li><li>You like talking to people, online or in person.</li><li>You want real sales experience with numbers you can point to.</li></ul></div>
+    <div class="panel"><h3>What it is not</h3>
+      <ul class="ticks no"><li>Not a salary or hourly job. You earn when you make a sale.</li><li>Not a pay-to-join program. You never pay us anything.</li><li>Not recruiting. You earn from your own sales to real customers.</li></ul></div>
+  </div>
+</section>
+
+<section data-view="sell">
+  <div class="hero"><h2>Two things you can sell. <em>Lead with the one that fits.</em></h2></div>
+  <div class="cols">
+    <div class="card" id="sell-jp">
+      <span class="tag">Your main product</span>
+      <h3>Job Pulse</h3>
+      <p><strong>We apply to jobs for people every weekday and get them ready for the interview.</strong></p>
+      <p>Who needs it: anyone job hunting, just graduated, laid off, or stuck somewhere they want out of.</p>
+      <div class="tablewrap"><table>
+        <tbody>
+          <tr><td>Starter</td><td class="big">$<span data-pay="starter">99</span>/mo</td><td>Up to 10 applications every weekday. 3-month minimum.</td></tr>
+          <tr><td>Pro</td><td class="big">$<span data-pay="pro">199</span>/mo</td><td>Up to 20 applications every weekday. 6-month minimum.</td></tr>
+        </tbody></table></div>
+      <p>Both plans include interview mentorship and a resume revamp.</p>
+    </div>
+    <div class="card" id="sell-ph">
+      <span class="tag">When it's a fit</span>
+      <h3>Packed House websites</h3>
+      <p><strong>We build websites for businesses that need one.</strong></p>
+      <p>Who needs it: a local business with no website, or one that looks old or broken. Barbers, salons, food trucks, gyms, contractors.</p>
+      <p>Each site is priced for that business. You find the business and get a yes to a conversation. The team handles the build and the close.</p>
+    </div>
+  </div>
+  <div class="panel" id="sell-how">
+    <h3>How a sale counts as yours</h3>
+    <div class="cols3">
+      <div><span class="tag">Job Pulse</span><p>You get your own rep code. Your customer gives it when they sign up.</p></div>
+      <div><span class="tag">Websites</span><p>You hand in the lead with your code before we talk to that business.</p></div>
+      <div><span class="tag">Every week</span><p>You see what closed under your code before payout day.</p></div>
+    </div>
+  </div>
+</section>
+
+<section data-view="pay">
+  <div class="hero"><h2>You earn on <em>every sale you bring in.</em></h2></div>
+  <div class="panel" id="pay-table">
+    <div class="tablewrap"><table>
+      <thead><tr><th>You sell</th><th>You earn</th><th>That looks like</th></tr></thead>
+      <tbody>
+        <tr><td>Job Pulse membership</td><td class="big"><span data-pay="jpPct">25</span>%</td><td>of the customer's first month: <strong data-pay="exStarter">$24.75</strong> on a Starter, <strong data-pay="exPro">$49.75</strong> on a Pro.</td></tr>
+        <tr><td>Packed House website</td><td class="big"><span data-pay="sitePct">15</span>%</td><td>of the website price: <strong data-pay="exSite">$150</strong> on a <span data-pay="siteExample">$1,000</span> site, as an example.</td></tr>
+      </tbody></table></div>
+  </div>
+  <div class="panel" id="pay-rules">
+    <h3>How payouts work</h3>
+    <ul class="ticks">
+      <li>Payouts go out every <span data-pay="payday">Friday</span> by Zelle, Cash App or PayPal.</li>
+      <li>You earn the commission when the customer's payment clears.</li>
+      <li>If a customer is refunded in the first 30 days, that commission is reversed.</li>
+      <li>Customers pay through the official website. You never handle their money.</li>
+    </ul>
+  </div>
+  <div class="panel" id="pay-calc">
+    <h3>What could a month look like?</h3>
+    <div class="calc">
+      <div class="sliders">
+        <div class="slider"><label for="nS">Starter sign-ups</label><output id="oS" for="nS">5</output><input id="nS" type="range" min="0" max="20" value="5"></div>
+        <div class="slider"><label for="nP">Pro sign-ups</label><output id="oP" for="nP">3</output><input id="nP" type="range" min="0" max="20" value="3"></div>
+        <div class="slider"><label for="nW">Websites sold <span class="fine">(at the example price)</span></label><output id="oW" for="nW">1</output><input id="nW" type="range" min="0" max="5" value="1"></div>
+      </div>
+      <div class="total"><b id="calcTotal">$0</b><span>in commission for that month</span></div>
+    </div>
+    <p class="fine">This is math, not a promise. What you earn depends on the sales you make. Website prices vary by business.</p>
+  </div>
+</section>
+
+<section data-view="path">
+  <div class="hero"><h2>Where this <em>takes you.</em></h2></div>
+  <div class="phases" id="path-phases">
+    <div class="card"><span class="tag">Week 1</span><h3>Get set up</h3><p>Sign the rep agreement, do a short training, and get your rep code and scripts.</p></div>
+    <div class="card"><span class="tag">Every week</span><h3>Sell</h3><p>Talk to people, send them to Job Pulse, hand in website leads. Get paid every <span data-pay="payday">Friday</span>.</p></div>
+    <div class="card"><span class="tag">After 3 sales</span><h3>Level up</h3><p>The Job Pulse engine starts sending applications for a salaried sales job for you, free.</p></div>
+  </div>
+  <div class="panel" id="path-job">
+    <span class="tag">The part most side gigs don't have</span>
+    <h2>Close 3 sales and we go after a <em>salaried sales job</em> for you.</h2>
+    <p>After your third sale, the Job Pulse engine starts working for you at no cost. We send applications for salaried sales roles on your behalf, the same way we do for our paying members.</p>
+    <p>By then you have what hiring managers ask for: customers you signed and revenue you brought in.</p>
+    <p class="fine">Nobody can promise you a job, and we won't. We put the work in with you.</p>
+  </div>
+</section>
+
+<section data-view="start">
+  <div class="hero"><h2>From yes to <em>your first sale.</em></h2></div>
+  <div class="steps" id="start-steps">
+    <div class="step done"><div><b>Apply</b><p>Done. That's why we're talking.</p></div></div>
+    <div class="step"><div><b>Sign the rep agreement</b><p>One short document. No fee, and you can leave anytime.</p></div></div>
+    <div class="step"><div><b>Training call</b><p>What to say, who to talk to, and what never to say.</p></div></div>
+    <div class="step"><div><b>Get your rep code</b><p>So every sale you bring in is tagged to you.</p></div></div>
+    <div class="step"><div><b>Make your first sale</b><p>Start with the people you already know.</p></div></div>
+  </div>
+  <div class="panel" id="start-rules">
+    <h3>The rules that protect you and the customer</h3>
+    <ul class="ticks">
+      <li>Never promise anyone a job or an interview.</li>
+      <li>Tell people about the plan's minimum term up front.</li>
+      <li>Never take money yourself. Customers pay on the website.</li>
+      <li>No spam. Talk to people who'd expect to hear from you.</li>
+      <li>When you post about us, say you earn from sales.</li>
+    </ul>
+  </div>
+</section>
+
+<section data-view="faq">
+  <div class="hero"><h2>Questions people <em>usually ask.</em></h2></div>
+  <div class="faq" id="faq-list"></div>
+</section>
+
+<section data-view="coach">
+  <div class="coach">
+    <div class="c-top"><span class="pill" id="cConn"><i></i><span id="cConnText">Connecting to your presentation…</span></span><span class="c-count" id="cCount"></span></div>
+    <div class="c-prog"><div id="cProg"></div></div>
+    <div class="c-card">
+      <div><div class="tag" id="cPhase"></div><h2 id="cTitle" style="margin-top:6px"></h2></div>
+      <div><div class="c-lab">Do</div><div class="c-do" id="cDo"></div></div>
+      <div><div class="c-lab">Say</div><div class="c-say" id="cSay"></div></div>
+      <div class="c-tip" id="cTip" hidden></div>
+    </div>
+    <div class="c-nav"><button class="btn" id="cBack" type="button">Back</button><button class="btn go" id="cNext" type="button">Next</button></div>
+    <details class="c-list"><summary>All steps</summary><ol id="cList"></ol></details>
+    <a class="btn" href="#role">Open the presentation here</a>
+  </div>
+</section>
+
+</main>
+<footer class="foot"><div class="wrap"><a href="#coach">Presenter remote</a></div></footer>
+
+<script>
+(function () {
+"use strict";
+
+/* The pay plan shown on screen. Change these three numbers and every slide, example and script line follows. */
+var PAY = { jpPct: 25, sitePct: 15, payday: "Friday", starter: 99, pro: 199, siteExample: 1000 };
+
+var VIEWS = ["role", "sell", "pay", "path", "start", "faq", "coach"];
+function $(id) { return document.getElementById(id); }
+function money(x) { var v = Math.round(x * 100) / 100; return "$" + v.toLocaleString("en-US", { minimumFractionDigits: v % 1 ? 2 : 0, maximumFractionDigits: 2 }); }
+var LS = { get: function (k, d) { try { var v = localStorage.getItem(k); return v == null ? d : v; } catch (e) { return d; } }, set: function (k, v) { try { localStorage.setItem(k, String(v)); } catch (e) {} } };
+var reduce = function () { return !!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches); };
+var EX = { starter: PAY.starter * PAY.jpPct / 100, pro: PAY.pro * PAY.jpPct / 100, site: PAY.siteExample * PAY.sitePct / 100 };
+
+/* fill the pay numbers everywhere */
+(function () {
+  var map = { jpPct: PAY.jpPct, sitePct: PAY.sitePct, payday: PAY.payday, starter: PAY.starter, pro: PAY.pro, siteExample: money(PAY.siteExample), exStarter: money(EX.starter), exPro: money(EX.pro), exSite: money(EX.site) };
+  [].forEach.call(document.querySelectorAll("[data-pay]"), function (n) { var k = n.getAttribute("data-pay"); if (map[k] != null) n.textContent = map[k]; });
+})();
+
+/* calculator */
+function calc() {
+  var s = +$("nS").value, p = +$("nP").value, w = +$("nW").value;
+  $("oS").textContent = s; $("oP").textContent = p; $("oW").textContent = w;
+  $("calcTotal").textContent = money(s * EX.starter + p * EX.pro + w * EX.site);
+}
+["nS", "nP", "nW"].forEach(function (id) { $(id).addEventListener("input", calc); });
+calc();
+
+/* questions */
+var FAQ = [
+  ["Does it cost anything to join?", "No. There is no fee to join, nothing to buy and no starter kit. If anyone asks you to pay to sell for Job Pulse, it is not us."],
+  ["Is this an MLM?", "No. You earn only from your own sales to real customers. You don't recruit anyone, and nobody earns off your sales but you."],
+  ["Is there a salary or hourly pay?", "No. This is commission only. If you don't make a sale, you don't get paid. You work as an independent contractor, on your own hours."],
+  ["When and how do I get paid?", "Every " + PAY.payday + ", by Zelle, Cash App or PayPal, for sales where the customer's payment has cleared."],
+  ["What if a customer cancels or gets a refund?", "If they are refunded in the first 30 days, that commission is reversed. After that it is yours."],
+  ["How do you know a sale is mine?", "You get your own rep code. Job Pulse customers give it when they sign up, and you hand in website leads under it."],
+  ["Do I need sales experience?", "No. You get training and scripts. Being good with people matters more than a sales background."],
+  ["How many hours do I need to put in?", "That's up to you. More conversations lead to more sales."],
+  ["How do I unlock the salaried job help?", "Close 3 sales. After that, the Job Pulse engine starts sending applications for salaried sales roles on your behalf, free. Nobody can promise you a job, and we won't."],
+  ["What about taxes?", "You handle your own taxes as an independent contractor. We collect a W-9 before your first payout."]
+];
+(function () {
+  var box = $("faq-list");
+  FAQ.forEach(function (f) {
+    var d = document.createElement("details"); d.className = "q";
+    var s = document.createElement("summary"); s.textContent = f[0];
+    var p = document.createElement("p"); p.textContent = f[1];
+    d.appendChild(s); d.appendChild(p); box.appendChild(d);
+  });
+})();
+
+/* full screen, so only the presentation shows on a shared screen */
+$("fsBtn").addEventListener("click", function () {
+  try {
+    if (document.fullscreenElement) { document.exitFullscreen(); return; }
+    var p = document.documentElement.requestFullscreen(); if (p && p.catch) p.catch(function () {});
+  } catch (e) {}
+});
+document.addEventListener("fullscreenchange", function () { $("fsBtn").textContent = document.fullscreenElement ? "Exit full screen" : "Full screen"; });
+
+/* ---------- coach: a remote that walks the presentation through the call ---------- */
+var STEPS = [
+  { phase: "Before the call", title: "Set up (5 minutes before)", view: "role", target: "",
+    do: "Open the presentation in one browser tab. Keep this remote open in a second window on the same computer, and it moves the presentation for you. In Zoom, share only the presentation tab, then press Full screen.",
+    say: "Nothing yet. Read their application one more time so you can use their name and their story.",
+    tip: "On a phone the remote can't move the laptop, so click along by hand. The pay on the slides is the real offer: " + PAY.jpPct + "% of the first month on Job Pulse and " + PAY.sitePct + "% on websites, paid every " + PAY.payday + ". Don't promise anything beyond what's on the slides." },
+  { phase: "Open", title: "Welcome them", view: "role", target: "",
+    do: "Don't share your screen yet. Just talk.",
+    say: "Thanks for hopping on. I read your application and I want to walk you through exactly what this is, how you get paid, and where it can take you.\n\nIt takes about ten minutes. Stop me anytime with questions." },
+  { phase: "Open", title: "Ask about them first", view: "role", target: "",
+    do: "Ask, then listen.",
+    say: "Before I show you anything, tell me a little about you. What made you apply?",
+    tip: "Remember one thing they say. Bring it back when you get to Your path." },
+  { phase: "Screen share", title: "Share your screen", view: "role", target: "role-hero",
+    do: "Share the presentation. Every step from here moves it to the right spot for you.",
+    say: "Let me share my screen so you can see it all laid out." },
+  { phase: "The role", title: "The short version", view: "role", target: "role-hero",
+    do: "Let them read the headline.",
+    say: "Here's the short version. Job Pulse helps people get hired. You bring us customers, and you get a cut of every sale.\n\nIt's commission only, fully remote, and you pick your hours." },
+  { phase: "The role", title: "The basics", view: "role", target: "role-stats",
+    do: "Point across the five boxes.",
+    say: "It costs nothing to join, ever. You work from anywhere, on your own schedule. Payouts go out every " + PAY.payday + ". And you have two things you can sell." },
+  { phase: "The role", title: "Be straight with them", view: "role", target: "role-fit",
+    do: "Point at \"What it is not\".",
+    say: "I want to be straight with you. There's no salary and no hourly pay. You earn when you sell.\n\nIf that works for you, this can be real money and real sales experience.",
+    tip: "Pause here. If commission only is a dealbreaker, better to find out now." },
+  { phase: "What you sell", title: "Job Pulse", view: "sell", target: "sell-jp",
+    do: "Point at the Job Pulse card.",
+    say: "First, Job Pulse. We apply to jobs for people every weekday and get them ready for the interview.\n\nThink about who you know: anyone job hunting, just graduated, laid off, or stuck somewhere they hate.\n\nPlans are " + PAY.starter + " or " + PAY.pro + " dollars a month. Your part is simple. Start the conversation and send them to us with your code." },
+  { phase: "What you sell", title: "Websites, when it fits", view: "sell", target: "sell-ph",
+    do: "Point at the Packed House card.",
+    say: "Second, Packed House. We build websites for businesses.\n\nIf you know a barber, a salon, a food truck, anybody with no website or a bad one, you ask if they'd like to see what theirs could look like. You hand us the lead and the team takes it from there.\n\nOnly bring this one up when it's a real fit." },
+  { phase: "What you sell", title: "How a sale counts as yours", view: "sell", target: "sell-how",
+    do: "Point at the three columns.",
+    say: "You get your own rep code. Your customers give it when they sign up, so every sale you bring in is tagged to you." },
+  { phase: "How you get paid", title: "The rates", view: "pay", target: "pay-table",
+    do: "Point at the percentages, then the dollar amounts.",
+    say: "Here's the money. On Job Pulse you earn " + PAY.jpPct + " percent of the customer's first month. That's " + money(EX.starter) + " on a Starter and " + money(EX.pro) + " on a Pro.\n\nOn websites you earn " + PAY.sitePct + " percent of the price." },
+  { phase: "How you get paid", title: "How payouts work", view: "pay", target: "pay-rules",
+    do: "Point down the list.",
+    say: "Payouts go out every " + PAY.payday + ". You earn the commission once the customer's payment clears. If someone's refunded in the first 30 days, that commission comes back out.\n\nAnd you never touch a customer's money. They pay on the website." },
+  { phase: "How you get paid", title: "Run the numbers together", view: "pay", target: "pay-calc",
+    do: "Ask the question, then drag the sliders to their answer.",
+    say: "Let's make it real. How many people do you know right now who are job hunting?\n\nSay a few of them sign up. Here's what that month looks like for you.\n\nThis is just math, not a promise. It comes down to the work you put in.",
+    tip: "Use their number, not yours. Never tell them what they will earn." },
+  { phase: "Your path", title: "The three stages", view: "path", target: "path-phases",
+    do: "Point left to right.",
+    say: "Here's how it goes. Week one, you get set up. Then you sell and get paid every " + PAY.payday + ". And once you close three sales, you level up." },
+  { phase: "Your path", title: "The salaried sales job", view: "path", target: "path-job",
+    do: "Slow down. This is the part that matters.",
+    say: "This is the part I care about most. Close three sales, and the Job Pulse engine starts working for you, free. We send applications for real, salaried sales jobs on your behalf.\n\nBy then you'll have what hiring managers ask for: customers you signed and money you brought in.\n\nWe can't promise anyone a job. Nobody honestly can. But we put the work in with you.",
+    tip: "Three sales is the number. Tie it back to what they told you at the start." },
+  { phase: "How to start", title: "The steps", view: "start", target: "start-steps",
+    do: "Point down the list.",
+    say: "Getting started is quick. You've already applied. Next is a short rep agreement, then a training call, then you get your rep code. After that, you go make your first sale." },
+  { phase: "How to start", title: "The rules", view: "start", target: "start-rules",
+    do: "Point down the list.",
+    say: "A few rules that protect you and the customer. Never promise anyone a job. Tell people about the minimum term up front. Never take money yourself. No spam. And when you post about us, say you earn from sales." },
+  { phase: "Questions", title: "Open it up", view: "faq", target: "faq-list",
+    do: "Stop talking and let them ask. Tap a question on screen if it comes up.",
+    say: "That's everything. What questions do you have?",
+    tip: "If you don't know an answer, say you'll find out and follow up. Don't guess." },
+  { phase: "Close", title: "Ask if they're in", view: "start", target: "start-steps",
+    do: "Ask, then stay quiet until they answer.",
+    say: "Based on everything you've seen, do you want in?" },
+  { phase: "Close", title: "Lock in the next step", view: "start", target: "",
+    do: "Stop sharing your screen. Let the team know they said yes so the rep agreement goes out.",
+    say: "Love it. You'll get the rep agreement by email. Once you sign it, we'll book your training and get you your code.\n\nWelcome to the team.",
+    tip: "If they're unsure, don't push. Ask what would help them decide and offer to follow up." }
+];
+var TARGETS = {}; STEPS.forEach(function (s) { if (s.target) TARGETS[s.target] = 1; });
+var booted = false, room = null, spotTimer = null;
+var cStep = Math.max(0, Math.min(STEPS.length - 1, Number(LS.get("jp-pitch-step", 0)) || 0));
+function isCoach() { return location.hash === "#coach"; }
+
+function spot(id) {
+  [].forEach.call(document.querySelectorAll(".spot"), function (n) { n.classList.remove("spot"); });
+  if (!id) { window.scrollTo({ top: 0, behavior: reduce() ? "auto" : "smooth" }); return; }
+  var n = $(id); if (!n) return;
+  n.scrollIntoView({ behavior: reduce() ? "auto" : "smooth", block: "center" });
+  n.classList.add("spot"); clearTimeout(spotTimer); spotTimer = setTimeout(function () { n.classList.remove("spot"); }, 2600);
+}
+function applyGo(d) {
+  if (!d || typeof d !== "object" || isCoach()) return;
+  var v = String(d.view || ""), target = TARGETS[String(d.target)] ? String(d.target) : "";
+  if (VIEWS.indexOf(v) >= 0 && v !== "coach" && location.hash.slice(1) !== v) location.hash = v;
+  setTimeout(function () { spot(target); }, 320);
+}
+function emitStep() {
+  if (!room || !isCoach()) return;
+  var s = STEPS[cStep];
+  try { var p = room.emit("go", { step: cStep, view: s.view, target: s.target || "" }); if (p && p.catch) p.catch(function () {}); } catch (e) {}
+}
+function renderCoach() {
+  var s = STEPS[cStep];
+  $("cPhase").textContent = s.phase;
+  $("cCount").textContent = "Step " + (cStep + 1) + " of " + STEPS.length;
+  $("cProg").style.width = ((cStep + 1) / STEPS.length * 100) + "%";
+  $("cTitle").textContent = s.title;
+  $("cDo").textContent = s.do;
+  $("cSay").textContent = s.say;
+  var tip = $("cTip"); tip.textContent = s.tip || ""; tip.hidden = !s.tip;
+  $("cBack").disabled = cStep === 0;
+  $("cNext").textContent = cStep === STEPS.length - 1 ? "Done" : "Next";
+  var list = $("cList"); while (list.firstChild) list.removeChild(list.firstChild);
+  STEPS.forEach(function (x, i) {
+    var li = document.createElement("li"), b = document.createElement("button");
+    b.type = "button"; b.textContent = (i + 1) + ". " + x.title; b.setAttribute("data-step", i);
+    if (i === cStep) b.setAttribute("aria-current", "step");
+    li.appendChild(b); list.appendChild(li);
+  });
+  LS.set("jp-pitch-step", cStep);
+  emitStep();
+}
+function goStep(i) { cStep = Math.max(0, Math.min(STEPS.length - 1, i)); renderCoach(); window.scrollTo(0, 0); }
+$("cBack").addEventListener("click", function () { goStep(cStep - 1); });
+$("cNext").addEventListener("click", function () { if (cStep < STEPS.length - 1) goStep(cStep + 1); });
+$("cList").addEventListener("click", function (e) { var b = e.target.closest("[data-step]"); if (b) goStep(Number(b.getAttribute("data-step"))); });
+document.addEventListener("keydown", function (e) {
+  if (!isCoach() || /input|textarea|select/i.test(e.target.tagName)) return;
+  if (e.key === "ArrowRight" || e.key === "PageDown") { e.preventDefault(); goStep(cStep + 1); }
+  if (e.key === "ArrowLeft" || e.key === "PageUp") { e.preventDefault(); goStep(cStep - 1); }
+});
+
+function updateConn() {
+  var pill = $("cConn"), txt = $("cConnText");
+  if (!booted) { pill.className = "pill"; txt.textContent = "Connecting to your presentation…"; return; }
+  if (!room) { pill.className = "pill off"; txt.textContent = "Remote sync is off. Click along on the laptop by hand."; return; }
+  var desks = 0, live = true;
+  try { desks = room.peers().filter(function (p) { return p.isMe && !p.sameTab && p.presence && p.presence.role === "desk"; }).length; } catch (e) {}
+  try { live = room.connected(); } catch (e) {}
+  if (!live) { pill.className = "pill"; txt.textContent = "Connecting to your presentation…"; }
+  else if (desks) { pill.className = "pill on"; txt.textContent = "Presentation is following"; }
+  else { pill.className = "pill off"; txt.textContent = "Open the presentation in another tab of this browser"; }
+}
+function setRole() {
+  if (!booted || !room) return;
+  try { var p = room.presence({ role: isCoach() ? "coach" : "desk" }); if (p && p.catch) p.catch(function () {}); } catch (e) {}
+}
+
+/* routing */
+function route() {
+  var v = (location.hash || "#role").slice(1); if (VIEWS.indexOf(v) < 0) v = "role";
+  [].forEach.call(document.querySelectorAll("section[data-view]"), function (s) { s.classList.toggle("on", s.getAttribute("data-view") === v); });
+  [].forEach.call(document.querySelectorAll(".tab"), function (a) { if (a.getAttribute("href") === "#" + v) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+  document.body.classList.toggle("is-coach", v === "coach");
+  $("brandSub").textContent = v === "coach" ? "Presenter remote" : "Sales team";
+  setRole();
+  if (v === "coach") { renderCoach(); updateConn(); } else window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", route);
+route();
+
+/* Sync between two tabs or windows of the same browser. Messages only ever say which section to show. */
+function localRoom() {
+  if (!("BroadcastChannel" in window)) return null;
+  var bc = new BroadcastChannel("jp-role"), id = Math.random().toString(36).slice(2), peers = {}, hs = {}, pcs = [], mine = {};
+  bc.onmessage = function (e) {
+    var m = e.data || {};
+    if (m.t === "emit") (hs[m.topic] || []).forEach(function (f) { f({ isMe: true, sameTab: false, data: m.data }); });
+    if (m.t === "presence" && typeof m.id === "string") {
+      var isNew = !peers[m.id]; peers[m.id] = { isMe: true, sameTab: false, presence: m.p || {} };
+      pcs.forEach(function (f) { f({ joined: isNew ? [peers[m.id]] : [] }); });
+      if (isNew) bc.postMessage({ t: "presence", id: id, p: mine });
+    }
+    if (m.t === "bye") { delete peers[m.id]; pcs.forEach(function (f) { f({ joined: [] }); }); }
+  };
+  window.addEventListener("pagehide", function () { try { bc.postMessage({ t: "bye", id: id }); } catch (e) {} });
+  return {
+    emit: function (topic, data) { bc.postMessage({ t: "emit", topic: topic, data: data }); },
+    on: function (topic, f) { (hs[topic] = hs[topic] || []).push(f); },
+    presence: function (p) { mine = p; bc.postMessage({ t: "presence", id: id, p: p }); },
+    peers: function () { return Object.keys(peers).map(function (k) { return peers[k]; }); },
+    onPeers: function (f) { pcs.push(f); },
+    connected: function () { return true; }
+  };
+}
+(function () {
+  try { room = localRoom(); } catch (e) { room = null; }
+  booted = true;
+  if (room) {
+    room.on("go", function (m) { applyGo(m.data); });
+    room.onPeers(function (ch) { updateConn(); if (isCoach() && ch.joined.length) emitStep(); });
+  }
+  setRole(); updateConn();
+  if (isCoach()) emitStep();
+})();
+})();
+</script>
+</body>
+</html>
