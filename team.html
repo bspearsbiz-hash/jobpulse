@@ -58,6 +58,8 @@
     <input type="hidden" name="_captcha" value="true">
     <input type="hidden" name="_next" value="https://joinjobpulse.com/team.html?sent=1">
     <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+    <input type="hidden" name="wants_to_sell" id="sellAll" value="">
+    <input type="hidden" name="lead_sources" id="srcAll" value="">
 
     <div class="row2">
       <div class="field"><label for="name">Full name</label><input id="name" name="name" required autocomplete="name" maxlength="80"></div>
@@ -69,8 +71,8 @@
     <h3 class="fsep">What you want to sell</h3>
     <div class="field"><label>Pick one or both</label>
       <div class="wt" id="sell">
-        <label><input type="checkbox" name="wants_to_sell" value="Job Pulse memberships"> Job Pulse memberships</label>
-        <label><input type="checkbox" name="wants_to_sell" value="Packed House websites"> Packed House websites</label>
+        <label><input type="checkbox" data-pick="sell" value="Job Pulse memberships"> Job Pulse memberships</label>
+        <label><input type="checkbox" data-pick="sell" value="Packed House websites"> Packed House websites</label>
       </div>
       <div class="err" id="sellErr">Pick at least one.</div></div>
 
@@ -84,13 +86,13 @@
     <div class="field"><label for="expd">Tell us about your experience <small>(optional)</small></label><textarea id="expd" name="experience_details" maxlength="1500" placeholder="Sales, customer service, anything where you talked to people"></textarea></div>
     <div class="field"><label>How will you find customers? <small>(pick all that fit)</small></label>
       <div class="wt">
-        <label><input type="checkbox" name="lead_sources" value="Friends and family"> Friends and family</label>
-        <label><input type="checkbox" name="lead_sources" value="Instagram"> Instagram</label>
-        <label><input type="checkbox" name="lead_sources" value="TikTok"> TikTok</label>
-        <label><input type="checkbox" name="lead_sources" value="Snapchat"> Snapchat</label>
-        <label><input type="checkbox" name="lead_sources" value="LinkedIn"> LinkedIn</label>
-        <label><input type="checkbox" name="lead_sources" value="Calls and texts"> Calls and texts</label>
-        <label><input type="checkbox" name="lead_sources" value="Local businesses in person"> Local businesses in person</label>
+        <label><input type="checkbox" data-pick="src" value="Friends and family"> Friends and family</label>
+        <label><input type="checkbox" data-pick="src" value="Instagram"> Instagram</label>
+        <label><input type="checkbox" data-pick="src" value="TikTok"> TikTok</label>
+        <label><input type="checkbox" data-pick="src" value="Snapchat"> Snapchat</label>
+        <label><input type="checkbox" data-pick="src" value="LinkedIn"> LinkedIn</label>
+        <label><input type="checkbox" data-pick="src" value="Calls and texts"> Calls and texts</label>
+        <label><input type="checkbox" data-pick="src" value="Local businesses in person"> Local businesses in person</label>
       </div></div>
     <div class="field"><label for="social">Your main social handle <small>(optional)</small></label><input id="social" name="social_handle" maxlength="80" placeholder="e.g. @yourname on Instagram"></div>
     <div class="field"><label for="why">Why do you want to do this?</label><textarea id="why" name="why_join" required maxlength="1500"></textarea></div>
@@ -128,6 +130,9 @@
     if (!anyPick()) {
       e.preventDefault(); var se = document.getElementById('sellErr'); se.style.display = 'block'; se.scrollIntoView({block: 'center'}); return;
     }
+    function picked(k) { return Array.prototype.filter.call(document.querySelectorAll('[data-pick="' + k + '"]'), function (x) { return x.checked; }).map(function (x) { return x.value; }).join(', '); }
+    document.getElementById('sellAll').value = picked('sell');
+    document.getElementById('srcAll').value = picked('src');
     var b = document.getElementById('go'); b.disabled = true; b.textContent = 'Sending…';
   });
 </script>
