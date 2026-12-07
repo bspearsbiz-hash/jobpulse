@@ -37,6 +37,9 @@
 {"@type":"Offer","name":"Starter","price":"99","priceCurrency":"USD","description":"Up to 10 applications every weekday, billed monthly, 3-month minimum","url":"https://joinjobpulse.com/#plans"},
 {"@type":"Offer","name":"Pro","price":"199","priceCurrency":"USD","description":"Up to 20 applications every weekday, billed monthly, 6-month minimum","url":"https://joinjobpulse.com/#plans"}]},
 {"@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "How does Job Pulse work?", "acceptedAnswer": {"@type": "Answer", "text": "You tell us the jobs you want. Our team finds fresh openings that match and submits real applications for you every weekday, right on the employer's own job board. You get a private dashboard with every application and its link."}},
+{"@type": "Question", "name": "I\u2019m nervous about the price. Is it worth it?", "acceptedAnswer": {"@type": "Answer", "text": "Totally fair. Starter is $99 a month, about $3.30 a day, for up to 10 real applications every weekday, a rebuilt resume and interview prep. Doing that yourself is hours of work every single day. And if it helps you land a job that pays even a little more, it can pay for itself many times over."}},
+{"@type": "Question", "name": "Why not just apply myself?", "acceptedAnswer": {"@type": "Answer", "text": "You can. But ten good applications a day, each one matched to the job, is a part-time job on its own. We do that work every weekday so your time and energy go into interviews, not forms."}},
+{"@type": "Question", "name": "Why is there a minimum?", "acceptedAnswer": {"@type": "Answer", "text": "Most job searches take weeks, not days. The minimum gives us time to rebuild your resume, learn what\u2019s working, and keep applying long enough for results to show up."}},
 {"@type": "Question", "name": "Is this mass-applying?", "acceptedAnswer": {"@type": "Answer", "text": "No. We only apply to roles that match the titles, pay and location you set, on the employer\u2019s own hiring page, so your applications reach the recruiter instead of getting filtered out as spam."}},
 {"@type": "Question", "name": "Why does applying early matter?", "acceptedAnswer": {"@type": "Answer", "text": "Most roles get the bulk of their applicants in the first few days, and recruiters often start screening the first batch. We focus on fresh postings so you\u2019re near the top of the pile, not buried at applicant 500."}},
 {"@type": "Question", "name": "When do applications start?", "acceptedAnswer": {"@type": "Answer", "text": "The next weekday after we get your intake and resume."}},
@@ -50,7 +53,7 @@
 ]}
 </script>
 <link rel="stylesheet" href="style.css?v=15">
-<style>.finder{display:grid;gap:14px}.fq b{display:block;font-size:15px;margin-bottom:8px}.fopts{display:flex;flex-wrap:wrap;gap:8px}.fopts button{font:inherit;font-size:14px;font-weight:700;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;min-height:44px;cursor:pointer}.fopts button.on{background:var(--pulse);color:var(--dark);border-color:var(--pulse)}.fres{margin-top:4px}.fres .why{color:var(--muted);font-size:14px;margin:0 0 10px}.fres .plan{max-width:420px}.linkbtn{background:none;border:0;color:var(--muted);text-decoration:underline;font:inherit;font-size:14px;margin:14px 0 6px;cursor:pointer;padding:8px 0;min-height:44px}#allPlans .plans{margin-top:6px}</style>
+<style>.finder{display:grid;gap:14px}.fq b{display:block;font-size:15px;margin-bottom:8px}.fopts{display:flex;flex-wrap:wrap;gap:8px}.fopts button{font:inherit;font-size:14px;font-weight:700;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;min-height:44px;cursor:pointer}.fopts button.on{background:var(--pulse);color:var(--dark);border-color:var(--pulse)}.fres{margin-top:4px}.fres .why{color:var(--muted);font-size:14px;margin:0 0 10px}.fres .plan{max-width:420px}.linkbtn{background:none;border:0;color:var(--muted);text-decoration:underline;font:inherit;font-size:14px;margin:14px 0 6px;cursor:pointer;padding:8px 0;min-height:44px}#allPlans .plans{margin-top:6px}.plans.two{max-width:720px;margin:0 auto}@media(max-width:560px){.plans.two{grid-template-columns:1fr}}</style>
 </head>
 <body>
 <main class="wrap">
@@ -63,7 +66,7 @@
   <section class="hero2">
     <div class="h-left">
       <h1>We get you the interview. <em>Then we get you ready for it.</em></h1>
-      <p class="lede"><b>You&rsquo;re qualified. Your applications just aren&rsquo;t getting seen.</b> We mentor you through every interview with a prep pack and practice, rebuild your resume for the jobs you want, and send a focused set of hand-picked applications for you every weekday.</p>
+      <p class="lede"><b>You&rsquo;re qualified. Your applications just aren&rsquo;t getting seen.</b> Job Pulse gives you more at-bats: we apply to up to 10 or 20 jobs that fit you every weekday, rebuild your resume for the jobs you want, and prep you for every interview. You just show up to the interviews.</p>
 
       <ul class="trust">
         <li><b>Mentorship + interview prep</b><span>a prep pack and practice for every interview</span></li>
@@ -116,19 +119,58 @@
     </div>
   </section>
 
+  <section class="sec" aria-labelledby="howh">
+    <h2 id="howh">How it works</h2>
+    <h3>More at-bats. More interviews.</h3>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><div><b>Pick your plan</b><p>Starter or Pro. Pay securely online in under a minute.</p></div></div>
+      <div class="step"><span class="n">2</span><div><b>Tell us what you want</b><p>A 2-minute form and your resume: the jobs you want, your pay floor, and remote or in person.</p></div></div>
+      <div class="step"><span class="n">3</span><div><b>We apply for you every weekday</b><p>Starting the next weekday, we send real applications to fresh roles that fit you, right on each employer&rsquo;s own hiring page. Every one shows up on your private dashboard.</p></div></div>
+      <div class="step"><span class="n">4</span><div><b>You take the interviews, prepared</b><p>We rebuild your resume in your first 2 business days, and every interview comes with a prep pack, a practice round and live group prep calls.</p></div></div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="planh">
+    <h2 id="planh">Plans</h2>
+    <h3>Pick how many at-bats you want.</h3>
+    <div class="plans two">
+      <a class="plan" href="https://buy.stripe.com/cNi3cv03SbNQ33z04Zebu05">
+        <span class="nm">Starter</span>
+        <span class="pr">$99<small>/mo</small></span>
+        <span class="big">Up to 10 applications every weekday</span>
+        <ul><li>Up to about 200 applications a month</li><li>Resume rebuilt for your target roles</li><li>Prep pack and practice for every interview</li><li>Live group prep calls</li><li>Private dashboard with every application</li><li>3-month minimum, then month to month</li></ul>
+        <span class="cta">Start with Starter &rarr;</span>
+      </a>
+      <a class="plan hot" href="https://buy.stripe.com/14A6oHdUI5ps7jP2d7ebu06">
+        <span class="tagline">Most at-bats</span>
+        <span class="nm">Pro</span>
+        <span class="pr">$199<small>/mo</small></span>
+        <span class="big">Up to 20 applications every weekday</span>
+        <ul><li>Up to about 400 applications a month</li><li>Resume rebuilt for your target roles</li><li>Prep pack and practice for every interview</li><li>Live group prep calls</li><li>Private dashboard with every application</li><li>6-month minimum, then month to month</li></ul>
+        <span class="cta">Start with Pro &rarr;</span>
+      </a>
+    </div>
+    <p class="note">Starter works out to about $3.30 a day. Billed monthly. After your minimum, cancel anytime online.</p>
+  </section>
+
   <section class="sec faq2" aria-labelledby="faqh">
     <h2 id="faqh" class="faqh">FAQ</h2>
     <details><summary>How does Job Pulse work?</summary><p>You tell us the jobs you want. Our team finds fresh openings that match and submits real applications for you every weekday, right on the employer&#x27;s own job board. You get a private dashboard with every application and its link.</p></details>
+    <details><summary>I&rsquo;m nervous about the price. Is it worth it?</summary><p>Totally fair. Starter is $99 a month, about $3.30 a day, for up to 10 real applications every weekday, a rebuilt resume and interview prep. Doing that yourself is hours of work every single day. And if it helps you land a job that pays even a little more, it can pay for itself many times over.</p></details>
+    <details><summary>Why not just apply myself?</summary><p>You can. But ten good applications a day, each one matched to the job, is a part-time job on its own. We do that work every weekday so your time and energy go into interviews, not forms.</p></details>
+    <details><summary>I already have a job. Is this for me?</summary><p>Yes. Job Pulse works in the background, so you can go after something better without spending your nights filling out applications.</p></details>
     <details><summary>Why does applying early matter?</summary><p>Most roles get the bulk of their applicants in the first few days, and recruiters often start screening the first batch. We focus on fresh postings so you&rsquo;re near the top of the pile, not buried at applicant 500.</p></details>
     <details><summary>Is this mass-applying?</summary><p>No. We only apply to roles that match the titles, pay and location you set, on the employer&rsquo;s own hiring page, so your applications reach the recruiter instead of getting filtered out as spam.</p></details>
     <details><summary>When do applications start?</summary><p>The next weekday after we get your intake and resume.</p></details>
     <details><summary>What kinds of jobs do you apply to?</summary><p>Any field: healthcare, trades, office, tech, sales and more. Remote, hybrid or in person in your city, in the US and Canada.</p></details>
-    <details><summary>Are these real applications?</summary><p>Yes. Every one is submitted on the company&#x27;s own hiring page, and you can open each link on your dashboard to see it.</p></details>
+    <details><summary>Is this legit? Are these real applications?</summary><p>Yes. Every one is submitted on the company&#x27;s own hiring page, and you can open each link on your dashboard to see it.</p></details>
     <details><summary>Do you fix my resume?</summary><p>Yes, on every plan. In your first 2 business days the Job Pulse team rebuilds your resume for the roles you want and sends it to you to approve. Applications start right away and use the new resume as soon as you approve it.</p></details>
     <details><summary>Do you help with interviews?</summary><p>Yes, it's half of what we do. Every member gets mentorship from the Job Pulse team: a prep pack for every interview (likely questions, sample answers from your real experience, and a practice round with feedback), plus live group prep calls.</p></details>
     <details><summary>Do you guarantee a job?</summary><p>No one honestly can. We guarantee the work: real applications to roles that actually fit you, every weekday there are good matches, and real prep when interviews come.</p></details>
+    <details><summary>What if I don&rsquo;t get interviews right away?</summary><p>Hiring takes time, so we keep swinging. We look at what&rsquo;s working and adjust your target roles and resume with you. You can see every application on your dashboard, so nothing is hidden.</p></details>
     <details><summary>Is my information safe?</summary><p>Your resume and answers are only used to apply for you, and your dashboard is private to you. We never sell your information.</p></details>
     <details><summary>Can I cancel?</summary><p>Plans are commitments: Starter has a 3-month minimum, Pro has a 6-month minimum. After Starter or Pro's minimum, it continues month to month and you can cancel anytime online. See the <a href="terms.html">Terms</a>.</p></details>
+    <details><summary>Why is there a minimum?</summary><p>Most job searches take weeks, not days. The minimum gives us time to rebuild your resume, learn what&rsquo;s working, and keep applying long enough for results to show up.</p></details>
   </section>
 
   <footer>
